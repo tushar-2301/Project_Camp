@@ -1,0 +1,19 @@
+{
+  "name": "project_camp",
+  "version": "1.0.0",
+  "description": "the first backend project of my life. Super excited for it, gotta learn a lot of things !!!!!!",
+  "keywords": [
+    "backend",
+    "API"
+  ],
+  "license": "ISC",
+  "author": "Tushar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.8.3"
+  }
+}
