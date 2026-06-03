@@ -9,11 +9,15 @@ import {
     registerUser,
     resetForgotPassword,
     verifyEmail,
+    resendEmailVerification,
 } from "../controllers/auth.controller.js";
 
 import {
-    userLoginValidator,
     userRegisterValidator,
+    userLoginValidator,
+    userChangeCurrentPasswordValidator,
+    userForgotPasswordValidator,
+    userResetForgotPasswordValidator,
 } from "../validators/index.js";
 
 import { validate } from "../middlewares/validator.middleware.js";
