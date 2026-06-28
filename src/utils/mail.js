@@ -4,7 +4,7 @@ import nodemailer from "nodemailer";
 // the param being passed to sendEmail is options and options should have :
 // 1.mailGenContent
 // 2.email -- to whom do we want to send the email
-// 3.subject
+// 3.subject    
 
 const sendEmail = async function (options) {
     const mailGenerator = new Mailgen({
@@ -14,6 +14,7 @@ const sendEmail = async function (options) {
             link: "https://taskmanagelink.com",
         },
     });
+
 
     const emailHtml = mailGenerator.generate(options.mailGenContent);
     const emailPlainText = mailGenerator.generatePlaintext(
@@ -40,7 +41,7 @@ const sendEmail = async function (options) {
     } catch (err) {
         console.error(
             "Email service failed siliently. Make sure that you have provided your MAILTRAP (the one which provides me a fake inbox) credentials in the .env file",
-        );
+        ); 
         console.error("Error :", err);
     }
 };

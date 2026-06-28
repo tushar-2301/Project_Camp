@@ -10,7 +10,7 @@ const storage = multer.diskStorage({
 });
 
 export const upload = multer({
-    storage: storage,
+    storage: storage,   // short me bas storage bhi likh sakta tha 
     limits: {
         fileSize: 1 * 1000 * 1000,
     },

@@ -15,7 +15,7 @@ const projMemSchema = new Schema(
             ref: "Project",
             trim: true,
             required: true,
-        },
+        }, 
 
         role: {
             type: String,
